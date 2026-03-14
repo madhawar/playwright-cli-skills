@@ -1,0 +1,28 @@
+{
+  "name": "code",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:camera_payload": "npx playwright test vibe/camera_payload_simple.spec.ts --reporter=list",
+    "test:payment_machine": "npx playwright test vibe/microlog_confirm.spec.ts --reporter=list"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@playwright/test": "^1.58.2",
+    "@types/ajv": "^0.0.5",
+    "@types/dotenv": "^6.1.1",
+    "@types/luxon": "^3.7.1",
+    "@types/mssql": "^9.1.8",
+    "@types/node": "^24.10.2",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "dotenv": "^17.2.3",
+    "luxon": "^3.7.2",
+    "mssql": "^12.2.0"
+  }
+}

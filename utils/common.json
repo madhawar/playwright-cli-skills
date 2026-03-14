@@ -1,0 +1,7 @@
+{
+    "DummyJSON": {
+        "addUser": {
+            "apiEndpoint": "/users/add"
+        }
+    }
+}

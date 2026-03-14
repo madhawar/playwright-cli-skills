@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Add User API Payload Schema",
+  "type": "object",
+  "required": ["firstName", "lastName", "age"],
+  "properties": {
+    "firstName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The first name of the user",
+      "example": "John"
+    },
+    "lastName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The last name of the user",
+      "example": "Doe"
+    },
+    "age": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 150,
+      "description": "The age of the user in years",
+      "example": 30
+    }
+  },
+  "additionalProperties": false
+}
